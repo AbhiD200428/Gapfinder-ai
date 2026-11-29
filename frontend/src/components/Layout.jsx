@@ -32,7 +32,7 @@ export default function Layout() {
 
   return (
     <ChatContext.Provider value={openChat}>
-      <div className="min-h-screen lg:grid lg:grid-cols-[15rem_1fr]">
+      <div className="min-h-screen lg:grid lg:grid-cols-[15rem_minmax(0,1fr)]">
         {/* Mobile top bar */}
         <div className="flex items-center justify-between border-b border-rule bg-sheet px-4 py-3 lg:hidden">
           <Brand />
@@ -80,7 +80,7 @@ export default function Layout() {
           </div>
         </aside>
 
-        <main className="px-5 py-8 sm:px-10 lg:py-12">
+        <main className="min-w-0 px-5 py-8 sm:px-10 lg:py-12">
           <div className="mx-auto max-w-5xl"><Outlet /></div>
         </main>
       </div>
@@ -92,7 +92,7 @@ export default function Layout() {
 function Brand() {
   return (
     <span className="font-display text-xl font-extrabold">
-      Gap<span className="mark mark-Weak">Finder</span>
+      Gap<span className="mark mark-Weak" style={{ margin: 0, marginLeft: '0.05em' }}>Finder</span>
     </span>
   )
 }
