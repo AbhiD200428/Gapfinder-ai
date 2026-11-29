@@ -1,0 +1,29 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local data (SQLite DB, Chroma vectors, generated PDFs)
+storage/
+*.db
+*.sqlite3
+backend/sample_data/pdf/
+
+# Frontend
+node_modules/
+frontend/dist/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

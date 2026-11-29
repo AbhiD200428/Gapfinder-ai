@@ -1,0 +1,132 @@
+Chapter 1: Cell Structure and Function
+
+1.1 Cell Theory and Cell Types
+
+The cell theory states that all living organisms are made of one or more cells, that the cell is the basic unit of structure and function in living things, and that all cells arise from pre-existing cells by division. The theory was built on the work of Schleiden, Schwann and Virchow.
+
+Cells are of two basic types. Prokaryotic cells, found in bacteria and archaea, have no membrane-bound nucleus; their DNA lies in a region called the nucleoid and is usually a single circular chromosome. Eukaryotic cells, found in plants, animals, fungi and protists, have a true nucleus enclosed by a nuclear envelope and contain membrane-bound organelles. Prokaryotic ribosomes are smaller (70S) than the 80S ribosomes in the cytoplasm of eukaryotic cells.
+
+1.2 The Cell Membrane
+
+The cell membrane is described by the fluid mosaic model proposed by Singer and Nicolson in 1972. The membrane is a phospholipid bilayer in which proteins float like tiles in a mosaic. Each phospholipid has a hydrophilic phosphate head that faces the watery surroundings and two hydrophobic fatty acid tails that point inward, away from water.
+
+Cholesterol molecules sit between the phospholipids and regulate membrane fluidity, preventing the membrane from becoming too rigid at low temperatures or too fluid at high temperatures. Integral proteins span the bilayer and often act as channels or carriers, while peripheral proteins are attached to the surface. Glycoproteins and glycolipids on the outer surface act in cell recognition. Because only small, non-polar molecules cross the bilayer easily, the membrane is described as selectively permeable.
+
+1.3 Cell Organelles
+
+The nucleus contains chromatin, made of DNA and histone proteins, and a nucleolus where ribosomal RNA is made and ribosomes are assembled. The nuclear envelope is a double membrane perforated by nuclear pores that allow mRNA to leave the nucleus.
+
+Mitochondria are the site of aerobic respiration and produce most of the cell's ATP. A mitochondrion has a double membrane; the inner membrane is folded into cristae, which increase the surface area for the electron transport chain. The fluid inside is called the matrix. Mitochondria contain their own circular DNA and 70S ribosomes, which supports the endosymbiotic theory.
+
+Chloroplasts, found in plant cells and algae, are the site of photosynthesis. Ribosomes are the site of protein synthesis; they may be free in the cytoplasm or attached to the rough endoplasmic reticulum. The Golgi apparatus modifies, packages and sorts proteins into vesicles for secretion.
+Chapter 2: Transport Across Membranes
+
+2.1 Diffusion and Facilitated Diffusion
+
+Diffusion is the net movement of particles from a region of higher concentration to a region of lower concentration, down a concentration gradient. It is a passive process, meaning it does not require energy from ATP. The rate of diffusion increases with a steeper concentration gradient, a larger surface area, a higher temperature and a shorter diffusion distance.
+
+Small non-polar molecules such as oxygen and carbon dioxide diffuse directly through the phospholipid bilayer. Ions and polar molecules such as glucose cannot cross the hydrophobic core easily, so they move by facilitated diffusion through channel proteins or carrier proteins. Facilitated diffusion is still passive and still moves substances down their concentration gradient.
+
+2.2 Osmosis and Water Potential
+
+Osmosis is the net movement of water molecules from a region of higher water potential to a region of lower water potential across a partially permeable membrane. Water potential is measured in kilopascals and given the symbol psi. Pure water has a water potential of zero, the highest possible value, so any solution has a negative water potential.
+
+When an animal cell is placed in a solution of higher water potential, water enters by osmosis and the cell may burst, a process called lysis. A plant cell in the same situation becomes turgid because the cellulose cell wall resists expansion. In a solution of lower water potential, a plant cell loses water and the cytoplasm pulls away from the cell wall, which is called plasmolysis.
+
+2.3 Active Transport and Bulk Transport
+
+Active transport is the movement of molecules or ions against their concentration gradient, from lower to higher concentration, using energy from ATP and carrier proteins. The sodium-potassium pump is a classic example: for every ATP used it pumps three sodium ions out of the cell and two potassium ions into the cell. Root hair cells use active transport to absorb mineral ions from the soil.
+
+Large molecules and particles are moved by bulk transport. In endocytosis the cell membrane surrounds material and pinches off to form a vesicle inside the cell; phagocytosis by white blood cells is an example. In exocytosis vesicles fuse with the cell membrane and release their contents outside the cell, as happens when digestive enzymes or hormones are secreted. Both processes require ATP.
+Chapter 3: Enzymes
+
+3.1 Enzyme Structure and the Active Site
+
+Enzymes are biological catalysts: globular proteins that speed up chemical reactions by lowering the activation energy, without being used up. Each enzyme has an active site, a region with a specific three-dimensional shape determined by the tertiary structure of the protein. Only a substrate with a complementary shape can bind to form an enzyme-substrate complex.
+
+The lock-and-key model suggests the active site is a rigid shape that exactly fits the substrate. The induced fit model, which is better supported by evidence, proposes that the active site changes shape slightly as the substrate binds, moulding around it and putting strain on bonds in the substrate, which lowers the activation energy.
+
+3.2 Factors Affecting Enzyme Activity
+
+As temperature rises, molecules gain kinetic energy and collide more often, so the rate of reaction increases up to the optimum temperature. Above the optimum, vibrations break the hydrogen and ionic bonds holding the tertiary structure, the active site changes shape and the enzyme is denatured. Denaturation is usually permanent. Most human enzymes have an optimum temperature of about 37 degrees Celsius.
+
+Each enzyme also has an optimum pH. Changes in pH alter the charges on amino acids in the active site, affecting bonding with the substrate; extreme pH denatures the enzyme. Pepsin in the stomach works best at about pH 2, while many intestinal enzymes prefer about pH 8. Increasing substrate concentration increases the rate until all active sites are occupied; at this point the enzyme concentration becomes the limiting factor and the rate reaches its maximum, called Vmax.
+
+3.3 Enzyme Inhibition
+
+A competitive inhibitor has a shape similar to the substrate and binds to the active site, preventing the substrate from binding. Its effect can be overcome by increasing the substrate concentration, because substrate molecules then outcompete the inhibitor.
+
+A non-competitive inhibitor binds to the enzyme at a site other than the active site, called an allosteric site. This changes the shape of the active site so the substrate can no longer bind. Increasing substrate concentration does not reverse non-competitive inhibition. End-product inhibition, where the final product of a metabolic pathway inhibits an enzyme early in the pathway, is a form of negative feedback that controls metabolism.
+Chapter 4: Photosynthesis
+
+4.1 Chloroplast Structure and Pigments
+
+Photosynthesis takes place in chloroplasts. A chloroplast is surrounded by a double membrane and contains stacks of flattened membrane discs called thylakoids; a stack of thylakoids is a granum. The thylakoid membranes hold the photosynthetic pigments and the electron carriers for the light-dependent reactions. The fluid surrounding the thylakoids is the stroma, where the Calvin cycle takes place.
+
+The main pigment is chlorophyll a, which acts as the reaction centre pigment. Accessory pigments such as chlorophyll b and carotenoids absorb light of other wavelengths and pass the energy to chlorophyll a, widening the range of light that can be used. Chlorophyll absorbs mainly red and blue light and reflects green light, which is why leaves look green. Pigments are grouped into light-harvesting systems called photosystems.
+
+4.2 Light-Dependent Reactions
+
+The light-dependent reactions take place on the thylakoid membranes. Light energy excites electrons in chlorophyll in photosystem II, and these high-energy electrons pass along an electron transport chain. The energy released is used to pump protons into the thylakoid space, and the protons flow back through ATP synthase, producing ATP. This process is called photophosphorylation.
+
+The electrons lost from photosystem II are replaced by photolysis, the splitting of water using light energy. Photolysis produces protons, electrons and oxygen; the oxygen released by photosynthesis comes from water, not from carbon dioxide. At photosystem I the electrons are re-excited and finally reduce NADP to form reduced NADP (NADPH). The products of the light-dependent reactions, ATP and reduced NADP, are used in the Calvin cycle.
+
+4.3 The Calvin Cycle
+
+The Calvin cycle, also called the light-independent reactions, takes place in the stroma. Carbon dioxide combines with ribulose bisphosphate (RuBP), a five-carbon compound, in a reaction catalysed by the enzyme rubisco. The unstable six-carbon product immediately splits into two molecules of glycerate 3-phosphate (GP).
+
+GP is reduced to triose phosphate (TP) using ATP and reduced NADP from the light-dependent reactions. For every six molecules of TP made, one is used to make glucose and other organic molecules, while five are used to regenerate RuBP, which requires more ATP. Because it depends on the products of the light-dependent reactions, the Calvin cycle stops soon after the light is switched off.
+
+4.4 Limiting Factors
+
+The rate of photosynthesis is controlled by light intensity, carbon dioxide concentration and temperature. According to the principle of limiting factors, the factor in shortest supply limits the rate; increasing any other factor has no effect. At low light intensity, light is the limiting factor; at high light intensity, carbon dioxide concentration or temperature usually becomes limiting.
+
+Temperature affects photosynthesis because the Calvin cycle is controlled by enzymes such as rubisco. Growers in glasshouses raise the carbon dioxide concentration, provide artificial lighting and keep the temperature near the optimum to increase crop yield.
+Chapter 5: Cellular Respiration
+
+5.1 Glycolysis
+
+Glycolysis is the first stage of both aerobic and anaerobic respiration and takes place in the cytoplasm. One glucose molecule is first phosphorylated using two ATP, then split into two molecules of triose phosphate. Each triose phosphate is oxidised to pyruvate. Overall, glycolysis produces a net gain of two ATP and two reduced NAD per glucose. It does not require oxygen.
+
+5.2 Link Reaction and Krebs Cycle
+
+If oxygen is available, pyruvate enters the mitochondrial matrix. In the link reaction pyruvate is decarboxylated, losing carbon dioxide, and dehydrogenated, producing reduced NAD; the remaining two-carbon acetyl group combines with coenzyme A to form acetyl coenzyme A.
+
+In the Krebs cycle, which takes place in the matrix, acetyl coenzyme A combines with a four-carbon compound, oxaloacetate, to form a six-carbon compound, citrate. Through a series of reactions citrate is decarboxylated and dehydrogenated back to oxaloacetate. Each turn of the cycle produces two carbon dioxide molecules, three reduced NAD, one reduced FAD and one ATP. The cycle turns twice for each glucose molecule.
+
+5.3 Electron Transport Chain
+
+The electron transport chain is located on the inner mitochondrial membrane, on the cristae. Reduced NAD and reduced FAD release hydrogen atoms, which split into protons and electrons. The electrons pass along a chain of carriers, releasing energy that is used to pump protons into the intermembrane space. The protons then diffuse back into the matrix through ATP synthase, producing ATP; this is called chemiosmosis.
+
+Oxygen is the final electron acceptor. It combines with electrons and protons to form water. Without oxygen the chain stops, reduced NAD is not reoxidised, and the Krebs cycle and link reaction also stop. Making ATP in this way is called oxidative phosphorylation, and it produces most of the ATP made in aerobic respiration, about 32 to 34 ATP per glucose.
+
+5.4 Anaerobic Respiration
+
+When oxygen is absent, only glycolysis can continue, yielding just two ATP per glucose. To keep glycolysis running, reduced NAD must be reoxidised so that NAD is available again. In animals, pyruvate is reduced to lactate in lactate fermentation; lactate can later be converted back to pyruvate in the liver when oxygen is available, which is part of repaying the oxygen debt.
+
+In yeast and plants, pyruvate is decarboxylated to ethanal, which is then reduced to ethanol in alcoholic fermentation. This releases carbon dioxide, which is why yeast is used to make bread rise, and the ethanol produced is used in brewing.
+Chapter 6: Genetics and Inheritance
+
+6.1 DNA Structure and Replication
+
+DNA is a double helix made of two antiparallel polynucleotide strands. Each nucleotide contains deoxyribose sugar, a phosphate group and one of four bases: adenine, thymine, guanine or cytosine. The strands are held together by hydrogen bonds between complementary base pairs: adenine pairs with thymine using two hydrogen bonds, and guanine pairs with cytosine using three.
+
+DNA replicates by semi-conservative replication, as shown by the Meselson and Stahl experiment. The enzyme DNA helicase breaks the hydrogen bonds and unwinds the double helix. Free nucleotides pair with the exposed bases on each template strand, and DNA polymerase joins the nucleotides together. Each new DNA molecule contains one original strand and one newly made strand.
+
+6.2 Mendel's Laws of Inheritance
+
+Gregor Mendel studied inheritance in pea plants. His law of segregation states that each organism has two alleles for each gene, and these separate during gamete formation so that each gamete carries only one allele. His law of independent assortment states that alleles of different genes are distributed to gametes independently of one another, provided the genes are on different chromosomes.
+
+A dominant allele is expressed in the phenotype whenever it is present, while a recessive allele is only expressed when two copies are present. An organism with two identical alleles is homozygous; one with two different alleles is heterozygous. The genotype is the combination of alleles, while the phenotype is the observable characteristic.
+
+6.3 Monohybrid and Dihybrid Crosses
+
+A monohybrid cross follows the inheritance of one gene. When two heterozygous parents are crossed, the expected phenotypic ratio in the offspring is 3 dominant to 1 recessive, and the genotypic ratio is 1 homozygous dominant to 2 heterozygous to 1 homozygous recessive. A test cross with a homozygous recessive individual reveals whether an organism showing the dominant phenotype is homozygous or heterozygous.
+
+A dihybrid cross follows two genes at once. Crossing two individuals heterozygous for both genes gives an expected phenotypic ratio of 9 to 3 to 3 to 1. A chi-squared test is used to decide whether the difference between observed and expected ratios is due to chance.
+
+6.4 Sex-Linked Inheritance
+
+In humans, sex is determined by the X and Y chromosomes: females are XX and males are XY. Genes carried on the X chromosome but not on the Y are called sex-linked. Because males have only one X chromosome, a recessive allele on their X chromosome is always expressed.
+
+Haemophilia and red-green colour blindness are examples of sex-linked recessive conditions, which is why they are far more common in males. A female with one recessive allele is called a carrier: she does not show the condition but can pass the allele to her children. An affected male cannot pass the allele to his sons, because sons inherit his Y chromosome.
