@@ -53,8 +53,8 @@ table. If Gemini fails on one topic, that topic falls back to offline questions 
 This is the core requirement, so it's enforced in code, not only in prompts.
 
 ```
-                ┌──────────────────────── STAGE A: RETRIEVAL ────────────────────────┐
- topic/question │ embed query → ChromaDB search (this user's collection,             │
+                ┌──────────────────────── STAGE A: RETRIEVAL ─────────────────────────┐
+ topic/question │ embed query → ChromaDB search (this user's collection,              │
  ─────────────► │ filtered by doc_type) → top-k chunks + metadata                     │
                 │ → drop chunks below the relevance threshold                         │
                 └──────────────────────────────┬──────────────────────────────────────┘
@@ -139,8 +139,7 @@ gapfinder-ai/
 │   ├── pages/                 Login, Materials, TopicMap, Quiz, GapReport, RevisionPlan, Progress
 │   ├── components/            Layout, TopicChat drawer, UI primitives
 │   └── lib/                   api client, auth context, useApi hook
-├── .env.example
-└── BEGINNER_GUIDE.md
+└── .env.example
 ```
 
 ## API overview
