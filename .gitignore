@@ -27,3 +27,6 @@ Thumbs.db
 .vscode/
 .idea/
 *.log
+
+# Guides
+BEGINNERS_GUIDE.md
