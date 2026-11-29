@@ -29,7 +29,7 @@ class Settings:
     max_upload_mb: int = int(_env("MAX_UPLOAD_MB", "20"))
 
     # --- Auth --------------------------------------------------------------
-    jwt_secret: str = _env("JWT_SECRET", "dev-only-secret-change-me")
+    jwt_secret: str = _env("JWT_SECRET", "dev-only-secret-change-me-before-deploying")
     jwt_expiry_hours: int = int(_env("JWT_EXPIRY_HOURS", "72"))
     demo_email: str = "student@demo.com"
     demo_password: str = "demo123"

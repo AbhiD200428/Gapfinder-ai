@@ -12,7 +12,7 @@ Upload → Topic map → Diagnostic quiz → Gap report → Revision plan → Re
 
 ## Quick start
 
-Requirements: Python 3.10+, Node 18+.
+Requirements: Python 3.10+, Node 20.19+ (Vite 8 won't start on older Node; `nvm install 22 && nvm use 22`).
 
 ```bash
 # 1. Backend
